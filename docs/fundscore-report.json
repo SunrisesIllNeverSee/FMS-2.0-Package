@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-09T14:52:35.314Z",
+  "lens": {
+    "round": "pre-seed",
+    "checkSize": "$250k",
+    "teamMode": "solo",
+    "naics": "unknown"
+  },
+  "scores": {
+    "coverageScore": 10,
+    "qualityScore": 6,
+    "overallScore": 8.4
+  },
+  "status": "pass",
+  "coverage": {
+    "checks": [
+      { "id": "readme-exists", "label": "README.md exists", "pass": true, "evidence": ["README.md"] },
+      { "id": "readme-oneliner", "label": "README contains a one-liner / problem statement", "pass": true, "evidence": ["README.md"] },
+      { "id": "readme-cta", "label": "README contains a CTA or contact info", "pass": true, "evidence": ["README.md"] },
+      { "id": "readme-demo", "label": "README contains a demo link or screenshot", "pass": true, "evidence": ["README.md"] },
+      { "id": "funding-or-roadmap", "label": "Funding or roadmap document exists", "pass": true, "evidence": ["ROADMAP.md"] },
+      { "id": "market-comps", "label": "Market / comparables document exists", "pass": true, "evidence": ["MARKET.md"] },
+      { "id": "risks-honest", "label": "Risks / honest assessment document exists", "pass": true, "evidence": ["RISKS.md"] },
+      { "id": "license", "label": "License / IP posture stated", "pass": true, "evidence": ["LICENSE"] },
+      { "id": "tests-or-ci", "label": "Tests or CI present", "pass": true, "evidence": ["fundscore/tests/core.test.js"] },
+      { "id": "security", "label": "Security posture hint present", "pass": true, "evidence": ["SECURITY.md"] },
+      { "id": "contact-team", "label": "Contact or team info present", "pass": true, "evidence": ["README.md"] },
+      { "id": "audience-customer", "label": "Audience or customer clearly identified", "pass": true, "evidence": ["README.md"] },
+      { "id": "architecture-diagram", "label": "Architecture diagram or interactive showcase", "pass": true, "evidence": ["ARCHITECTURE.md"] },
+      { "id": "governance-proof", "label": "Governance or constitutional framework present", "pass": true, "evidence": ["GOVERNANCE.md"] }
+    ]
+  }
+}

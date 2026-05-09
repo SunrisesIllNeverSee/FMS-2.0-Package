@@ -4,6 +4,14 @@ The Floating Moat Standard (FMS) is a proposed framework for classifying competi
 
 This repository contains version 2.0 of the standard in both Markdown and LaTeX source form, plus a rendered PDF.
 
+## Public Console
+
+The repository includes a static frontend in `docs/` for GitHub Pages.
+
+The console presents the FMS tier explorer, current Fundscore snapshot, diligence packet navigation, and local Fundscore commands.
+
+Live site: <https://sunrisesillneversee.github.io/FMS-2.0-Package/>
+
 ## Ecosystem
 
 FMS is the standard. Fundscore is the companion instrument.
@@ -25,6 +33,7 @@ See `ECOSYSTEM.md` for the relationship between FMS, Fundscore, and the broader 
 - `MARKET.md` - audience, use context, and adjacent categories
 - `GOVERNANCE.md` - project governance and change principles
 - `SECURITY.md` - security reporting and CI/tooling scope
+- `docs/` - GitHub Pages static frontend
 - `Makefile` - convenience commands for rebuilding the PDF
 
 ## Build
