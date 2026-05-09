@@ -4,11 +4,20 @@ The Floating Moat Standard (FMS) is a proposed framework for classifying competi
 
 This repository contains version 2.0 of the standard in both Markdown and LaTeX source form, plus a rendered PDF.
 
+## Ecosystem
+
+FMS is the standard. Fundscore is the companion instrument.
+
+FMS defines how to reason about defensibility. Fundscore checks whether a repository exposes enough public evidence for that claim to be evaluated with discipline.
+
+See `ECOSYSTEM.md` for the relationship between FMS, Fundscore, and the broader repo-native diligence loop.
+
 ## Files
 
 - `FMS-2.0.md` - canonical Markdown source
 - `FMS-2.0.tex` - LaTeX source for PDF rendering
 - `FMS-2.0.pdf` - rendered PDF artifact
+- `ECOSYSTEM.md` - relationship between FMS and Fundscore
 - `Makefile` - convenience commands for rebuilding the PDF
 
 ## Build
@@ -31,6 +40,8 @@ make clean
 
 This repository includes `fundscore`, a deterministic repo-readiness scorer, under `fundscore/`.
 
+Fundscore does not prove that a project has a moat. It measures whether the repo exposes enough evidence for credible evaluation: roadmap, risks, governance, license posture, tests or CI, security posture, market context, public proof links, and related artifacts.
+
 Run it locally:
 
 ```sh
@@ -40,6 +51,8 @@ node bin/fundscore.js .. --md
 ```
 
 GitHub Actions runs Fundscore on pushes to `main` and on pull requests. Pull requests receive a Markdown report comment, and pushes upload the JSON report as an artifact.
+
+Fundscore currently lives in the broader [`Mos2es_Signomy`](https://github.com/SunrisesIllNeverSee/Mos2es_Signomy/tree/main/fundscore) project and is vendored here for repo-local scoring.
 
 ## Status
 
