@@ -1,0 +1,15 @@
+# Fundscore configuration for the Floating Moat Standard repo
+
+lens:
+  round: pre-seed
+  teamMode: solo
+
+required:
+  readme-exists: true
+  license: true
+  governance-proof: true
+
+thresholds:
+  warn: 5
+  fail: 3
+

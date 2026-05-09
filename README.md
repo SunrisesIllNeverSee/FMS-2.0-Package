@@ -27,6 +27,20 @@ To remove LaTeX build artifacts:
 make clean
 ```
 
+## Fundscore
+
+This repository includes `fundscore`, a deterministic repo-readiness scorer, under `fundscore/`.
+
+Run it locally:
+
+```sh
+cd fundscore
+npm install
+node bin/fundscore.js .. --md
+```
+
+GitHub Actions runs Fundscore on pushes to `main` and on pull requests. Pull requests receive a Markdown report comment, and pushes upload the JSON report as an artifact.
+
 ## Status
 
 - Status: Proposed Standard
@@ -40,4 +54,3 @@ make clean
 This work is licensed under the Creative Commons Attribution 4.0 International License.
 
 See `LICENSE` for the license summary and the full legal code at <https://creativecommons.org/licenses/by/4.0/legalcode>.
-
