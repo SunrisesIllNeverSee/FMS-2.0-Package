@@ -18,6 +18,13 @@ See `ECOSYSTEM.md` for the relationship between FMS, Fundscore, and the broader 
 - `FMS-2.0.tex` - LaTeX source for PDF rendering
 - `FMS-2.0.pdf` - rendered PDF artifact
 - `ECOSYSTEM.md` - relationship between FMS and Fundscore
+- `FMS-EVIDENCE.md` - checklist for evaluating FMS-style repo evidence
+- `ARCHITECTURE.md` - repository architecture and Fundscore CI flow
+- `ROADMAP.md` - near-term and long-term development path
+- `RISKS.md` - known risks and limitations
+- `MARKET.md` - audience, use context, and adjacent categories
+- `GOVERNANCE.md` - project governance and change principles
+- `SECURITY.md` - security reporting and CI/tooling scope
 - `Makefile` - convenience commands for rebuilding the PDF
 
 ## Build
@@ -54,6 +61,18 @@ GitHub Actions runs Fundscore on pushes to `main` and on pull requests. Pull req
 
 Fundscore currently lives in the broader [`Mos2es_Signomy`](https://github.com/SunrisesIllNeverSee/Mos2es_Signomy/tree/main/fundscore) project and is vendored here for repo-local scoring.
 
+### Report Visibility
+
+Fundscore still runs on every push to `main`, but push report artifacts are optional.
+
+To upload the JSON report artifact on every push, set the repository variable:
+
+```txt
+FUNDSCORE_UPLOAD_ON_PUSH=true
+```
+
+Manual workflow runs also include an `upload_report` option. Pull requests continue to receive the Markdown report comment.
+
 ## Status
 
 - Status: Proposed Standard
@@ -61,6 +80,10 @@ Fundscore currently lives in the broader [`Mos2es_Signomy`](https://github.com/S
 - Version: 2.0
 - Date: March 2, 2026
 - Author: Deric J. McHenry, Ello Cello LLC
+
+## Contact
+
+For questions, corrections, or review, contact `burnmydays@proton.me` or open a GitHub issue or pull request.
 
 ## License
 

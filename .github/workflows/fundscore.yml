@@ -4,6 +4,16 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+    inputs:
+      upload_report:
+        description: "Upload the JSON Fundscore report artifact"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
 
 permissions:
   contents: read
@@ -77,10 +87,12 @@ jobs:
             }
 
       - name: Upload JSON report artifact
-        if: github.event_name == 'push'
+        if: |
+          github.event_name == 'pull_request' ||
+          (github.event_name == 'workflow_dispatch' && inputs.upload_report == 'true') ||
+          (github.event_name == 'push' && vars.FUNDSCORE_UPLOAD_ON_PUSH == 'true')
         uses: actions/upload-artifact@v4
         with:
           name: fundscore-report
           path: fundscore/fundscore-report.json
           retention-days: 30
-
